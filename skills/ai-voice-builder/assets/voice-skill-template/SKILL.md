@@ -1,5 +1,5 @@
 ---
-name: {{FIRSTNAME_LOWER}}-voice
+name: "{{FIRSTNAME_LOWER}}-voice"
 description: "Write as {{FULLNAME}}, in their real voice, mined from their own sent emails and sales calls. Use whenever Claude drafts anything {{FIRSTNAME}} will send or publish as themselves: email replies, cold emails, follow-ups after calls, proposal cover emails, LinkedIn posts, DMs, comments and connection notes, even if they don't mention voice. Triggers on \"reply to this\", \"answer this email\", \"draft a follow-up\", \"write a cold email to\", \"write a post about\", \"DM this person\", \"in my voice\", \"sound like me\", \"how would I say this\". {{OFFER}} Not for text written as someone else or for company brand guidelines."
 ---
 
