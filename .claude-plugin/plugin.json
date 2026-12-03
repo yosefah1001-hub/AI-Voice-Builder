@@ -1,0 +1,10 @@
+{
+  "name": "ai-voice-builder",
+  "displayName": "AI Voice Builder",
+  "version": "2.0.0",
+  "description": "Learn your real voice from your sent emails and sales call transcripts, filter out anything AI-written, and build a personal <name>-voice skill that writes email replies, cold outreach and LinkedIn posts that sound like you.",
+  "author": {
+    "name": "Yousef Ahmad"
+  },
+  "keywords": ["voice", "copywriting", "email", "linkedin", "cold-outreach", "ai-writing", "course"]
+}
