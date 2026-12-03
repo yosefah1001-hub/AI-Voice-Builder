@@ -1,0 +1,20 @@
+{
+  "name": "ai-voice-builder",
+  "owner": {
+    "name": "Yousef Ahmad"
+  },
+  "metadata": {
+    "description": "Yousef Ahmad's AI Voice Builder plugin."
+  },
+  "plugins": [
+    {
+      "name": "ai-voice-builder",
+      "source": "./",
+      "description": "Learn your real voice from your sent emails and sales call transcripts, filter out anything AI-written, and build a personal <name>-voice skill that writes email replies, cold outreach and LinkedIn posts that sound like you.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Yousef Ahmad"
+      }
+    }
+  ]
+}
